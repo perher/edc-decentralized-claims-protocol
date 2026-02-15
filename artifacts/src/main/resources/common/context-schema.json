@@ -2,20 +2,20 @@
   "$schema": "https://json-schema.org/draft/2019-09/schema",
   "title": "ContextSchema",
   "type": "array",
+  "items": {
+    "type": "string"
+  },
   "allOf": [
     {
-      "$ref": "#/definitions/ContextSchema"
+      "$ref": "#/definitions/Context"
     }
   ],
-  "$id": "https://w3id.org/dspace-dcp/v08/common/context-schema.json",
+  "$id": "https://w3id.org/dspace-dcp/v1.0/common/context-schema.json",
   "definitions": {
-    "ContextSchema": {
+    "Context": {
       "type": "array",
       "items": {
-        "type": "string",
-        "items": {
-          "type": "string"
-        }
+        "type": "string"
       },
       "contains": {
         "const": "https://w3id.org/dspace-dcp/v1.0/dcp.jsonld"
